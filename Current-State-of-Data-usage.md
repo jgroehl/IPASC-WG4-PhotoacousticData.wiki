@@ -2,7 +2,7 @@
 
 Currently, all systems use proprietary file formats. These are generally viewable with vendor specific software. In most cases a MATLAB interface is provided that enables "software independend" access to the saved data. Depending on the use case of the user, currently the vendor specific software and the MATLAB interfaces are used in parallel. 
 
-## Examples
+## Currently used systems
 
 * iThera medical, MSOT / RSOM
   * Proprietary .nod file format
@@ -18,4 +18,11 @@ Currently, all systems use proprietary file formats. These are generally viewabl
   * Proprietary file format
   * some metadata contained in the header of the data file
   * most meta data is contained in a separate xml file
+  * Multi-Modal PA-US images are stored in two separate binary files
   * MATLAB conversion tool to convert into .mat files
+
+* Fraunhofer DiPhas (DKFZ system)
+  * Proprietary NRRD file format
+  * meta data integrated into header of data file
+  * additional meta data available as .xml
+  * NRRD file format integratable into Python, MATLAB and c++ with open tools/packages
