@@ -10,7 +10,7 @@ Currently, all systems use proprietary file formats. These are generally viewabl
   * MATLAB interface to access saved data as matrices 
 
 * Senomedical 
-  * Proprietary .lod file format
+  * Proprietary .lom file format
   * 3D+t file format with interleaved PA and US images
   * MATLAB interface to work with LOD files
 
