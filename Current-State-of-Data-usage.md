@@ -12,7 +12,7 @@ Currently, all systems use proprietary file formats. These are generally viewabl
 * Senomedical 
   * Proprietary .lom file format
   * 3D+t file format with interleaved PA and US images
-  * MATLAB interface to work with LOD files
+  * MATLAB interface to work with LOM files
 
 * Visualsonics
   * Proprietary file format
