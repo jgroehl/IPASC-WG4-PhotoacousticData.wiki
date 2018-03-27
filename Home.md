@@ -8,6 +8,8 @@ Protocols of meetings can be found here: [[Protocols]]
 
 ## Aims and Goals
 
+**Facilitate the use of raw RF and beamformed PA/US data across different groups and companies**
+
 * Identification and of a list of parameters and metrics needed as metadata
   * what has been done to the data?
   * allows semantic interpretation of the parameters
