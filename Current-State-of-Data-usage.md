@@ -4,12 +4,12 @@ Currently, all systems use proprietary file formats. These are generally viewabl
 
 ## Currently used systems
 
-* iThera medical, MSOT / RSOM
+* iThera Medical, MSOT / RSOM
   * Proprietary .nod file format
   * Scan data .xml file with meta data
   * MATLAB interface to access saved data as matrices 
 
-* Senomedical 
+* Seno Medical 
   * Proprietary .lom file format
   * 3D+t file format with interleaved PA and US images
   * MATLAB interface to work with LOM files
