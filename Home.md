@@ -22,7 +22,7 @@ Protocols of meetings can be found here: [[Protocols]]
 
 ## Current Questions
 
-* Can we provide a guideline on how to store our standardized list of meta data into the DICOM format? (This would make the data PACS compatible and thus highly usable for clinical / preclinical applications)
+* Can/Should we provide a guideline on how to store our standardized list of meta data into the DICOM format? (This would make the data PACS compatible and thus highly usable for clinical / preclinical applications)
 
 
 
