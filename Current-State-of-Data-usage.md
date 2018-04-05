@@ -8,6 +8,7 @@ Currently, all systems use proprietary file formats. These are generally viewabl
   * Proprietary .nod file format
   * Scan data .xml file with meta data
   * MATLAB interface to access saved data as matrices 
+  * Python Toolbox to access .nod files
 
 * Seno Medical 
   * Proprietary .lom file format
