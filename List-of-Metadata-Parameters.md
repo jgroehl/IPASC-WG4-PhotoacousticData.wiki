@@ -1,6 +1,6 @@
 | Basic Parameter|  Parameter description |
 | ------------- |  ------------- |
-| Space dimensions |  {2|3|4}; is this a 2D, 3D, or 3D+t recording |
+| Space dimensions |  {2;3;4}; is this a 2D, 3D, or 3D+t recording |
 | sizes |  {x, y, z, t}; size of the recording in each of the dimensions listed above |
 | endocing | the encoding of the stored data e.g. {raw, gzip} |
 | dtype | data type of the stored data e.g. {float..} |
