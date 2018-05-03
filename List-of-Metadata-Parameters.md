@@ -1,13 +1,29 @@
-| Parameter  |  Parameter description |
+| Basic Parameter|  Parameter description |
 | ------------- |  ------------- |
-| Space dimension |  number of dimensions in image |
-| Sample size |  samples along the space dimensions |
-| Imaging depth |  imaging depth in [cm] |
+| Space dimensions |  {2|3|4}; is this a 2D, 3D, or 3D+t recording |
+| sizes |  {x, y, z, t}; size of the recording in each of the dimensions listed above |
+| endocing | the encoding of the stored data e.g. {raw, gzip} |
+| dtype | data type of the stored data e.g. {float..} |
+
+| Transducer Parameter | Parameter description |
+| ------------- |  ------------- |
+| transducer origin | {x, y, z}; the origin of the transducer in world coordinates |
+| transducer type | Description of Transducer Type |
+| transducer central frequency |  |
+| transducer bandwidth |  |
+| transducer elements | {List of transducer element parameters} |
+| transducer sampling rate | spacing in the y direction |
+| transducer tgc | {list of value:depth pairs}; Time Gain Compensation set by the acquisition device to account for acoustic attenuation. Values relate to the signal increase at a specific depth in dB. |
+
+| Transducer Element Parameter |  Parameter description |
+| ------------- |  ------------- |
+| transducer element origin | {x, y, z}; the origin of the transducer element, in the transducer's frame of reference |
+| transducer element orientation | {x, y, z}; normal vector of the transducer element's direction |
+
+
+| Illumination Geometry Parameter|  Parameter description |
+| ------------- |  ------------- |
+
 | space orientation | |
-| space origin | |
-| Spacing | Values describing the voxel spacing in the different spatial dimensions |
-| Transducer type | Value describes the US transducer type. (e.g. US curved array, US linear array, Fabry Perot) |
-| Central frequency | |
-| Frequency bandwidth | |
 | Laser energy correction |  |
-| Time Gain Compensation | The Time Gain Compensation set by the acquisition device to account for acoustic attenuation. Values relate to the signal increase at a specific depth in dB |
+
